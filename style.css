@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #1a1a2e;
+    color: white;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background: #16213e;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    color: #00ff88;
+    display: inline-block;
+}
+
+.search-container {
+    float: right;
+    display: flex;
+    gap: 10px;
+}
+
+#searchInput {
+    padding: 10px 20px;
+    width: 250px;
+    border: 2px solid #00ff88;
+    border-radius: 25px;
+    background: #0f3460;
+    color: white;
+}
+
+#searchBtn {
+    padding: 10px 25px;
+    background: #00ff88;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.categories {
+    text-align: center;
+    padding: 20px 0;
+    background: #0f3460;
+}
+
+.category-btn {
+    padding: 10px 25px;
+    margin: 5px;
+    background: #1a1a2e;
+    border: none;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.category-btn.active,
+.category-btn:hover {
+    background: #00ff88;
+    color: black;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px 0;
+}
+
+.game-card {
+    background: #16213e;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,255,136,0.2);
+}
+
+.game-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.game-info {
+    padding: 20px;
+}
+
+.game-title {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #00ff88;
+}
+
+.game-version {
+    background: #0f3460;
+    padding: 5px 10px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.download-btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background: #00ff88;
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background: #16213e;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    .search-container {
+        float: none;
+        margin-top: 15px;
+    }
+    
+    #searchInput {
+        width: 100%;
+    }
+}
